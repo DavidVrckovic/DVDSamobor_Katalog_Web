@@ -12,8 +12,8 @@ require_once($directory_prefix . "Assets/php/main.php");
     <!-- Meta tags -->
     <meta charset="UTF-8">
     <meta name="author" content="David, Matija">
-    <meta name="description" content="A website where you can play Tic Tac Toe">
-    <meta name="keywords" content="Tic Tac Toe, Noughts and Crosses, Xs and Os, Game, Play">
+    <meta name="description" content="A catalog for DVD Samobor vehicles and equipment">
+    <meta name="keywords" content="Catalog, DVD, Samobor, Vehicle, Equipment, 210, 220, 221, 280">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Title & Favicon -->
@@ -31,15 +31,10 @@ require_once($directory_prefix . "Assets/php/main.php");
 
 
 <body>
-
-    <!-- Header & Navigation -->
-    <?php
-    //include_once($navigation_php_url);
-    ?>
     
-    <main style="height: 100svh;">
+    <main class="full_height">
 
-        <img src="<?= $main_image_url ?>" alt="" style="height: auto;">
+        <img class="full_height full_width" src="<?= $main_image_url ?>" alt="Main Image">
 
     </main>
 
